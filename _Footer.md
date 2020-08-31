@@ -1,1 +1,1 @@
-# Sistema de Valoracion de Puestos por Competencias Basados en los Métodos de Vision 90°, 180° y 360°
+# Sistema de Gestión por Competencias Basados en los Métodos de Vision 90°, 180° y 360°
