@@ -1,0 +1,2 @@
+# La gestión por competencias es un proceso que permite identificar las capacidades de las personas que son requeridas en cada puesto de trabajo a través de un perfil cuantificable y medible objetivamente. 
+El uso de una herramienta informática que facilite la automatización del proceso es de gran importancia en las organizaciones que buscan agilidad y conocer los resultados de la empresa y una mejor conducción del empleado en el mejoramiento personal en el puesto. # 
